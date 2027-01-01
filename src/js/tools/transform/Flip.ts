@@ -9,11 +9,11 @@ export class Flip extends AbstractTransformTool {
   constructor() {
     super();
     this.toolId = "tool-flip";
-    this.helpText = "Flip horizontally";
+    this.helpText = "Віддзеркалити по горизонталі";
     this.tooltipDescriptors = [
-      { key: "alt", description: "Flip vertically" },
-      { key: "ctrl", description: "Apply to all layers" },
-      { key: "shift", description: "Apply to all frames" }
+      { key: "alt", description: "Віддзеркалити по вертикалі" },
+      { key: "ctrl", description: "Для всіх шарів" },
+      { key: "shift", description: "Для всіх кадрів" }
     ];
   }
 

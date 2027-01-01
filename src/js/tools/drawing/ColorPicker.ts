@@ -12,7 +12,7 @@ export class ColorPicker extends BaseTool {
   constructor() {
     super();
     this.toolId = "tool-colorpicker";
-    this.helpText = "Color picker";
+    this.helpText = "Піпетка";
     this.shortcut = Shortcuts.TOOL.COLORPICKER;
   }
 

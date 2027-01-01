@@ -20,7 +20,7 @@ export class LassoSelect extends AbstractDragSelect {
     super();
 
     this.toolId = "tool-lasso-select";
-    this.helpText = "Lasso selection";
+    this.helpText = "Довільне виділення";
     this.shortcut = Shortcuts.TOOL.LASSO_SELECT;
   }
 

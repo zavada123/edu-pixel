@@ -53,17 +53,17 @@ export class PreviewActionsController {
       original: {
         button: Dom.getElement<HTMLElement>(".original-size-button"),
         shortcut: Shortcuts.MISC.X1_PREVIEW,
-        tooltip: "Original size preview"
+        tooltip: "Перегляд у справжньому розмірі"
       },
       best: {
         button: Dom.getElement<HTMLElement>(".best-size-button"),
         shortcut: Shortcuts.MISC.BEST_PREVIEW,
-        tooltip: "Best size preview"
+        tooltip: "Перегляд у зручному розмірі"
       },
       full: {
         button: Dom.getElement<HTMLElement>(".full-size-button"),
         shortcut: Shortcuts.MISC.FULL_PREVIEW,
-        tooltip: "Full size preview"
+        tooltip: "Перегляд на всю ширину"
       }
     };
     this.toggleOnionSkinButton = Dom.getElement<HTMLElement>(
@@ -99,7 +99,7 @@ export class PreviewActionsController {
     registerShortcut(this.toggleGridShortcut, this.toggleGrid_.bind(this));
 
     const onionSkinTooltip = TooltipFormatter.format(
-      "Toggle onion skin",
+      "Калька (показати сусідні кадри)",
       this.onionSkinShortcut
     );
     this.toggleOnionSkinButton.setAttribute("title", onionSkinTooltip);

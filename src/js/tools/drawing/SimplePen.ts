@@ -22,7 +22,7 @@ export class SimplePen extends BaseTool {
   constructor() {
     super();
     this.toolId = "tool-pen";
-    this.helpText = "Pen tool";
+    this.helpText = "Олівець";
     this.shortcut = Shortcuts.TOOL.PEN;
 
     this.previousCol = null;

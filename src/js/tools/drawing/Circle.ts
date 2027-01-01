@@ -11,7 +11,7 @@ export class Circle extends ShapeTool {
     super();
 
     this.toolId = "tool-circle";
-    this.helpText = "Circle tool";
+    this.helpText = "Коло";
     this.shortcut = Shortcuts.TOOL.CIRCLE;
   }
 

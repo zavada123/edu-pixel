@@ -86,7 +86,7 @@ export class LayersListController {
   }
 
   createButtonTooltips_(): void {
-    const addTooltip = TooltipFormatter.format("Create a layer", undefined, [
+    const addTooltip = TooltipFormatter.format("Новий шар", undefined, [
       { key: "shift", description: "Clone current layer" }
     ]);
     const addButton = Dom.getElement<HTMLElement>(
@@ -95,18 +95,16 @@ export class LayersListController {
     );
     addButton.setAttribute("title", addTooltip);
 
-    const moveDownTooltip = TooltipFormatter.format(
-      "Move layer down",
-      undefined,
-      [{ key: "shift", description: "Move to the bottom" }]
-    );
+    const moveDownTooltip = TooltipFormatter.format("Шар нижче", undefined, [
+      { key: "shift", description: "Move to the bottom" }
+    ]);
     const moveDownButton = Dom.getElement<HTMLElement>(
       '[data-action="down"]',
       this.rootEl
     );
     moveDownButton.setAttribute("title", moveDownTooltip);
 
-    const moveUpTooltip = TooltipFormatter.format("Move layer up", undefined, [
+    const moveUpTooltip = TooltipFormatter.format("Шар вище", undefined, [
       { key: "shift", description: "Move to the top" }
     ]);
     const moveUpButton = Dom.getElement<HTMLElement>(

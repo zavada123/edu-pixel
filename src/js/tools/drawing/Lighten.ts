@@ -17,12 +17,12 @@ export class Lighten extends SimplePen {
     super();
 
     this.toolId = "tool-lighten";
-    this.helpText = "Lighten";
+    this.helpText = "Освітлення";
     this.shortcut = Shortcuts.TOOL.LIGHTEN;
 
     this.tooltipDescriptors = [
-      { key: "ctrl", description: "Darken" },
-      { key: "shift", description: "Apply only once per pixel" }
+      { key: "ctrl", description: "Затемнити" },
+      { key: "shift", description: "Лише один раз для кожного пікселя" }
     ];
   }
 

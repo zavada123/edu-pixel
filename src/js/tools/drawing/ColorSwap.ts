@@ -15,12 +15,12 @@ export class ColorSwap extends BaseTool {
   constructor() {
     super();
     this.toolId = "tool-colorswap";
-    this.helpText = "Paint all pixels of the same color";
+    this.helpText = "Заміна кольору: фарбує всі пікселі того самого кольору";
     this.shortcut = Shortcuts.TOOL.COLORSWAP;
 
     this.tooltipDescriptors = [
-      { key: "ctrl", description: "Apply to all layers" },
-      { key: "shift", description: "Apply to all frames" }
+      { key: "ctrl", description: "Для всіх шарів" },
+      { key: "shift", description: "Для всіх кадрів" }
     ];
   }
 

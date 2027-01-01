@@ -17,10 +17,10 @@ export class Stroke extends BaseTool {
   constructor() {
     super();
     this.toolId = "tool-stroke";
-    this.helpText = "Stroke tool";
+    this.helpText = "Лінія";
     this.shortcut = Shortcuts.TOOL.STROKE;
     this.tooltipDescriptors = [
-      { key: "shift", description: "Hold shift to draw straight lines" }
+      { key: "shift", description: "Тримай Shift, щоб малювати прямі лінії" }
     ];
 
     // Stroke's first point coordinates (set in applyToolAt)

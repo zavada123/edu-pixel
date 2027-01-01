@@ -390,7 +390,7 @@ export class FramesListController {
     cloneFrameButton.setAttribute("data-placement", "right");
     cloneFrameButton.setAttribute("data-tile-number", String(tileNumber));
     cloneFrameButton.setAttribute("data-tile-action", ACTION.CLONE);
-    cloneFrameButton.setAttribute("title", "Duplicate this frame");
+    cloneFrameButton.setAttribute("title", "Копія кадру");
     cloneFrameButton.className =
       "tile-overlay duplicate-frame-action icon-frame-duplicate-white";
     cloneFrameButton.setAttribute("data-test-id", "duplicate-frame-button");
@@ -400,7 +400,7 @@ export class FramesListController {
     const deleteButton = document.createElement("button");
     deleteButton.setAttribute("rel", "tooltip");
     deleteButton.setAttribute("data-placement", "right");
-    deleteButton.setAttribute("title", "Delete this frame");
+    deleteButton.setAttribute("title", "Видалити кадр");
     deleteButton.setAttribute("data-tile-number", String(tileNumber));
     deleteButton.setAttribute("data-tile-action", ACTION.DELETE);
     deleteButton.className =

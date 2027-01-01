@@ -9,7 +9,7 @@ export class CurrentColorsPalette {
   colorSorter: ColorSorter;
 
   constructor() {
-    this.name = "Current colors";
+    this.name = "Використані кольори";
     this.id = Constants.CURRENT_COLORS_PALETTE_ID;
     this.colorSorter = new ColorSorter();
   }

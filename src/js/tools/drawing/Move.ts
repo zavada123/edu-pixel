@@ -19,13 +19,13 @@ export class Move extends BaseTool {
   constructor() {
     super();
     this.toolId = Move.TOOL_ID;
-    this.helpText = "Move tool";
+    this.helpText = "Переміщення";
     this.shortcut = Shortcuts.TOOL.MOVE;
 
     this.tooltipDescriptors = [
-      { key: "ctrl", description: "Apply to all layers" },
-      { key: "shift", description: "Apply to all frames" },
-      { key: "alt", description: "Wrap canvas borders" }
+      { key: "ctrl", description: "Для всіх шарів" },
+      { key: "shift", description: "Для всіх кадрів" },
+      { key: "alt", description: "Переносити через край полотна" }
     ];
 
     // Stroke's first point coordinates (set in applyToolAt)

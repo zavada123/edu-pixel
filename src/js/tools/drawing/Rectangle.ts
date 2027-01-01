@@ -11,7 +11,7 @@ export class Rectangle extends ShapeTool {
     super();
 
     this.toolId = "tool-rectangle";
-    this.helpText = "Rectangle tool";
+    this.helpText = "Прямокутник";
     this.shortcut = Shortcuts.TOOL.RECTANGLE;
   }
 

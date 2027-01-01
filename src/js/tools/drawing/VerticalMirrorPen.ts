@@ -13,12 +13,12 @@ export class VerticalMirrorPen extends SimplePen {
     super();
 
     this.toolId = "tool-vertical-mirror-pen";
-    this.helpText = "Vertical Mirror pen";
+    this.helpText = "Дзеркальне перо";
     this.shortcut = Shortcuts.TOOL.MIRROR_PEN;
 
     this.tooltipDescriptors = [
-      { key: "ctrl", description: "Use horizontal axis" },
-      { key: "shift", description: "Use horizontal and vertical axis" }
+      { key: "ctrl", description: "Горизонтальна вісь" },
+      { key: "shift", description: "Дві осі: горизонтальна й вертикальна" }
     ];
   }
 

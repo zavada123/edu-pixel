@@ -10,7 +10,7 @@ export class PaintBucket extends BaseTool {
   constructor() {
     super();
     this.toolId = "tool-paint-bucket";
-    this.helpText = "Paint bucket tool";
+    this.helpText = "Заливка";
     this.shortcut = Shortcuts.TOOL.PAINT_BUCKET;
   }
 

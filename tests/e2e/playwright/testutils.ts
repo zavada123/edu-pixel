@@ -1346,7 +1346,7 @@ export const assertTopLayerOpacity = async (
         (await indicator.getAttribute("data-original-title")) ??
         (await indicator.getAttribute("title"))
     )
-    .toBe(`Layer opacity (${opacity})`);
+    .toBe(`Прозорість шару (${opacity})`);
 };
 
 /**
@@ -2715,7 +2715,7 @@ export const assertSwatchHighlights = async (
 /** Check the message that the selected palette has no colors */
 export const assertEmptyPaletteMessage = async (page: Page): Promise<void> => {
   await expect(page.locator(".palettes-list-colors")).toContainText(
-    "No color in this palette"
+    "У палітрі ще немає кольорів"
   );
 };
 

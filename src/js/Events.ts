@@ -82,6 +82,7 @@ export type EventArgs = {
   KEYBOARD_EVENT: [event: KeyboardEvent];
   TRANSFORMATION_EVENT: [toolId: string, event: MouseEvent];
   EXTERNAL_PISKEL_READY: [];
+  FILE_DOWNLOADED: [filename: string];
 };
 
 export type EventName = keyof EventArgs;
@@ -194,5 +195,8 @@ export const Events: { [K in EventName]: K } = {
 
   // A piskel external to the editor has been loaded and attached
   // to window._externalPiskel to be applied.
-  EXTERNAL_PISKEL_READY: "EXTERNAL_PISKEL_READY"
+  EXTERNAL_PISKEL_READY: "EXTERNAL_PISKEL_READY",
+
+  // A file was given to the browser to download
+  FILE_DOWNLOADED: "FILE_DOWNLOADED"
 };
