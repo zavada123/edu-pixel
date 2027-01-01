@@ -1,3 +1,16 @@
+# edu-pixel: pixel animation trainer of EduProstir
+
+A fork of Piskel with 8 lessons for grade 7 (topics 19-21, computer animation)
+and a Ukrainian interface. See `NOTICE.md` for the changes.
+
+- `/pixel/`: the lesson list. `/pixel/?lesson=lesson1` .. `lesson8`: a lesson
+  with a task card. `/pixel/?lesson=free`: the editor with no task.
+- Lessons and checks: `src/js/edu/catalog.ts`, `src/js/edu/checks.ts`; tests
+  in `tests/unit-tests/edu/` and `tests/e2e/playwright/integration/edu/`.
+- Build: `npm ci && npm run build`; the static page is in `dest/prod`.
+
+---
+
 Piskel 
 ======
 

@@ -7,7 +7,7 @@ export class Eraser extends SimplePen {
     super();
 
     this.toolId = "tool-eraser";
-    this.helpText = "Eraser tool";
+    this.helpText = "Гумка";
     this.shortcut = Shortcuts.TOOL.ERASER;
   }
 

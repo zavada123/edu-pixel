@@ -12,7 +12,7 @@ export class RectangleSelect extends AbstractDragSelect {
     super();
 
     this.toolId = "tool-rectangle-select";
-    this.helpText = "Rectangle selection";
+    this.helpText = "Прямокутне виділення";
     this.shortcut = Shortcuts.TOOL.RECTANGLE_SELECT;
   }
 

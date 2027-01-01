@@ -103,7 +103,7 @@ test.describe('Create palette', () => {
   test('should update current colors palette when drawing new colors', { tag: ['@colors-and-palettes.current-colors'] }, async ({ page }) => {
     await openEditor(page);
 
-    // Default palette is "Current colors" — starts empty on a blank canvas
+    // Default palette is "Використані кольори" — starts empty on a blank canvas
     const colorSwatches = page.locator('.palettes-list-color');
     const initialCount = await colorSwatches.count();
 
@@ -227,11 +227,11 @@ test.describe('Create palette', () => {
 
     const paletteSelect = testId(page, 'palette-select');
     const optionTexts = await paletteSelect.locator('option').allInnerTexts();
-    expect(optionTexts).toContain('Current colors');
+    expect(optionTexts).toContain('Використані кольори');
     expect(optionTexts).toContain('My Custom Palette');
 
-    // Switch to "Current colors" — should show red + green (canvas colors)
-    await paletteSelect.selectOption({ label: 'Current colors' });
+    // Switch to "Використані кольори" — should show red + green (canvas colors)
+    await paletteSelect.selectOption({ label: 'Використані кольори' });
     expect(await getPaletteColors(page)).toEqual(['#00ff00', '#ff0000'].sort());
 
     // Switch back to "My Custom Palette" — should show green + blue

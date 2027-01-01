@@ -13,7 +13,7 @@ export class Crop extends Tool {
   constructor() {
     super();
     this.toolId = "tool-crop";
-    this.helpText = "Crop the sprite";
+    this.helpText = "Обрізати малюнок";
     this.tooltipDescriptors = [
       {
         description:

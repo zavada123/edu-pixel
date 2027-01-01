@@ -87,7 +87,7 @@ test.describe('Dialogs', () => {
     await wait(100);
     await assertDialogOpen(page, 'cheatsheet');
     await expect(page.locator('.dialog-title')).toHaveCount(1);
-    await expect(page.locator('.dialog-title')).toHaveText('Keyboard shortcuts');
+    await expect(page.locator('.dialog-title')).toHaveText('Гарячі клавіші');
 
     // Once it is closed, the other dialog can open.
     await page.keyboard.press('Escape');

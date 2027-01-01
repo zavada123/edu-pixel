@@ -106,18 +106,18 @@ test.describe('Customized shortcuts', () => {
   test('should be marked with * in the cheatsheet', { tag: ['@keyboard-shortcuts.custom-marker'] }, async ({ page }) => {
     await openEditor(page);
     await openCheatsheet(page);
-    await assertShortcutDescription(page, 'tool-pen', 'Pen tool');
+    await assertShortcutDescription(page, 'tool-pen', 'Олівець');
 
     // Remap the pen: only that shortcut is marked.
     await remapShortcut(page, 'tool-pen', 'w');
     await assertShortcutKey(page, 'tool-pen', 'W');
-    await assertShortcutDescription(page, 'tool-pen', 'Pen tool *');
-    await assertShortcutDescription(page, 'tool-eraser', 'Eraser pen tool');
+    await assertShortcutDescription(page, 'tool-pen', 'Олівець *');
+    await assertShortcutDescription(page, 'tool-eraser', 'Гумка');
 
     // Give it its default key again: it is no longer marked.
     await remapShortcut(page, 'tool-pen', 'p');
     await assertShortcutKey(page, 'tool-pen', 'P');
-    await assertShortcutDescription(page, 'tool-pen', 'Pen tool');
+    await assertShortcutDescription(page, 'tool-pen', 'Олівець');
   });
 
   test('should be remembered in this browser only', { tag: ['@keyboard-shortcuts.persist'] }, async ({ page, browser }) => {
@@ -175,7 +175,7 @@ test.describe('Keys that cannot be remapped', () => {
       // A notification says no, and the pen keeps its key.
       await assertNotification(page, `Key cannot be remapped (${shown})`);
       await assertShortcutKey(page, 'tool-pen', 'P');
-      await assertShortcutDescription(page, 'tool-pen', 'Pen tool');
+      await assertShortcutDescription(page, 'tool-pen', 'Олівець');
     });
   }
 

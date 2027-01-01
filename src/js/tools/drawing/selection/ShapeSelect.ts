@@ -13,7 +13,7 @@ export class ShapeSelect extends BaseSelect {
     super();
 
     this.toolId = "tool-shape-select";
-    this.helpText = "Shape selection";
+    this.helpText = "Виділення фігури";
     this.shortcut = Shortcuts.TOOL.SHAPE_SELECT;
   }
 

@@ -9,11 +9,11 @@ export class Rotate extends AbstractTransformTool {
   constructor() {
     super();
     this.toolId = "tool-rotate";
-    this.helpText = "Counter-clockwise rotation";
+    this.helpText = "Поворот проти годинникової стрілки";
     this.tooltipDescriptors = [
-      { key: "alt", description: "Clockwise rotation" },
-      { key: "ctrl", description: "Apply to all layers" },
-      { key: "shift", description: "Apply to all frames" }
+      { key: "alt", description: "Поворот за годинниковою стрілкою" },
+      { key: "ctrl", description: "Для всіх шарів" },
+      { key: "shift", description: "Для всіх кадрів" }
     ];
   }
 

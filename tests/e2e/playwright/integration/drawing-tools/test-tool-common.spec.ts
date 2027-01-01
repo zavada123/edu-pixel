@@ -710,23 +710,23 @@ test.describe('Tool tooltips', () => {
   // The labels depend on the browser's system: macOS labels have their own tests.
   test.use({ userAgent: WINDOWS_USER_AGENT });
 
-  const SELECTION = 'Drag the selection to move it. You may switch to other layers and frames. CTRL+C Copy the selected area CTRL+V Paste the copied area SHIFT Hold to move the content';
+  const SELECTION = 'Перетягни виділене, щоб перемістити його. Можна перейти до інших шарів і кадрів. CTRL+C Копіювати виділене CTRL+V Вставити скопійоване SHIFT Тримай, щоб рухати вміст';
   const TOOLTIPS = [
-    { tool: 'tool-pen', text: 'Pen tool (P)' },
-    { tool: 'tool-vertical-mirror-pen', text: 'Vertical Mirror pen (V) CTRL Use horizontal axis SHIFT Use horizontal and vertical axis' },
-    { tool: 'tool-paint-bucket', text: 'Paint bucket tool (B)' },
-    { tool: 'tool-colorswap', text: 'Paint all pixels of the same color (A) CTRL Apply to all layers SHIFT Apply to all frames' },
-    { tool: 'tool-eraser', text: 'Eraser tool (E)' },
-    { tool: 'tool-stroke', text: 'Stroke tool (L) SHIFT Hold shift to draw straight lines' },
-    { tool: 'tool-rectangle', text: 'Rectangle tool (R) SHIFT Keep 1 to 1 ratio' },
-    { tool: 'tool-circle', text: 'Circle tool (C) SHIFT Keep 1 to 1 ratio' },
-    { tool: 'tool-move', text: 'Move tool (M) CTRL Apply to all layers SHIFT Apply to all frames ALT Wrap canvas borders' },
-    { tool: 'tool-shape-select', text: `Shape selection (Z) ${SELECTION}` },
-    { tool: 'tool-rectangle-select', text: `Rectangle selection (S) ${SELECTION}` },
-    { tool: 'tool-lasso-select', text: `Lasso selection (H) ${SELECTION}` },
-    { tool: 'tool-lighten', text: 'Lighten (U) CTRL Darken SHIFT Apply only once per pixel' },
-    { tool: 'tool-dithering', text: 'Dithering tool (T)' },
-    { tool: 'tool-colorpicker', text: 'Color picker (O)' },
+    { tool: 'tool-pen', text: 'Олівець (P)' },
+    { tool: 'tool-vertical-mirror-pen', text: 'Дзеркальне перо (V) CTRL Горизонтальна вісь SHIFT Дві осі: горизонтальна й вертикальна' },
+    { tool: 'tool-paint-bucket', text: 'Заливка (B)' },
+    { tool: 'tool-colorswap', text: 'Заміна кольору: фарбує всі пікселі того самого кольору (A) CTRL Для всіх шарів SHIFT Для всіх кадрів' },
+    { tool: 'tool-eraser', text: 'Гумка (E)' },
+    { tool: 'tool-stroke', text: 'Лінія (L) SHIFT Тримай Shift, щоб малювати прямі лінії' },
+    { tool: 'tool-rectangle', text: 'Прямокутник (R) SHIFT Однакові ширина й висота' },
+    { tool: 'tool-circle', text: 'Коло (C) SHIFT Однакові ширина й висота' },
+    { tool: 'tool-move', text: 'Переміщення (M) CTRL Для всіх шарів SHIFT Для всіх кадрів ALT Переносити через край полотна' },
+    { tool: 'tool-shape-select', text: `Виділення фігури (Z) ${SELECTION}` },
+    { tool: 'tool-rectangle-select', text: `Прямокутне виділення (S) ${SELECTION}` },
+    { tool: 'tool-lasso-select', text: `Довільне виділення (H) ${SELECTION}` },
+    { tool: 'tool-lighten', text: 'Освітлення (U) CTRL Затемнити SHIFT Лише один раз для кожного пікселя' },
+    { tool: 'tool-dithering', text: 'Шахова заливка (T)' },
+    { tool: 'tool-colorpicker', text: 'Піпетка (O)' },
   ];
 
   for (const { tool, text } of TOOLTIPS) {
@@ -746,7 +746,7 @@ test.describe('Tool tooltips', () => {
     await assertShortcutKey(page, 'tool-pen', 'Q');
     await closeCheatsheet(page);
 
-    await assertToolTooltip(page, 'tool-pen', 'Pen tool (Q)');
+    await assertToolTooltip(page, 'tool-pen', 'Олівець (Q)');
   });
 
   // Each tool used with the right button, with a blue secondary color.

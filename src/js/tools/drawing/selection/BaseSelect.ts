@@ -45,11 +45,11 @@ export class BaseSelect extends BaseTool {
     this.tooltipDescriptors = [
       {
         description:
-          "Drag the selection to move it. You may switch to other layers and frames."
+          "Перетягни виділене, щоб перемістити його. Можна перейти до інших шарів і кадрів."
       },
-      { key: "ctrl+c", description: "Copy the selected area" },
-      { key: "ctrl+v", description: "Paste the copied area" },
-      { key: "shift", description: "Hold to move the content" }
+      { key: "ctrl+c", description: "Копіювати виділене" },
+      { key: "ctrl+v", description: "Вставити скопійоване" },
+      { key: "shift", description: "Тримай, щоб рухати вміст" }
     ];
 
     $.subscribe(

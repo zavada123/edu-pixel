@@ -9,10 +9,10 @@ export class Center extends AbstractTransformTool {
   constructor() {
     super();
     this.toolId = "tool-center";
-    this.helpText = "Align image to the center";
+    this.helpText = "Вирівняти малюнок по центру";
     this.tooltipDescriptors = [
-      { key: "ctrl", description: "Apply to all layers" },
-      { key: "shift", description: "Apply to all frames" }
+      { key: "ctrl", description: "Для всіх шарів" },
+      { key: "shift", description: "Для всіх кадрів" }
     ];
   }
 

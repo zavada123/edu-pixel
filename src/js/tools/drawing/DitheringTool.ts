@@ -9,7 +9,7 @@ export class DitheringTool extends SimplePen {
   constructor() {
     super();
     this.toolId = "tool-dithering";
-    this.helpText = "Dithering tool";
+    this.helpText = "Шахова заливка";
     this.shortcut = Shortcuts.TOOL.DITHERING;
   }
 

@@ -10,7 +10,7 @@ export class Clone extends AbstractTransformTool {
   constructor() {
     super();
     this.toolId = "tool-clone";
-    this.helpText = "Clone current layer to all frames";
+    this.helpText = "Скопіювати поточний шар у всі кадри";
     this.tooltipDescriptors = [];
   }
 

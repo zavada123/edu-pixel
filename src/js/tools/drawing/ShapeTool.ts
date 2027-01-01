@@ -31,7 +31,7 @@ export abstract class ShapeTool extends BaseTool {
     this.startRow = null;
 
     this.tooltipDescriptors = [
-      { key: "shift", description: "Keep 1 to 1 ratio" }
+      { key: "shift", description: "Однакові ширина й висота" }
     ];
   }
 

@@ -184,8 +184,8 @@ test.describe('Cancelling the palette dialog', () => {
     await cancelPaletteDialog(page);
 
     // There's no new palette.
-    await assertPaletteOptions(page, ['Current colors']);
-    await assertSelectedPalette(page, 'Current colors');
+    await assertPaletteOptions(page, ['Використані кольори']);
+    await assertSelectedPalette(page, 'Використані кольори');
   });
 
   test('should discard the changes to an existing palette', { tag: ['@colors-and-palettes.palette-dialog-cancel'] }, async ({ page }) => {
@@ -200,7 +200,7 @@ test.describe('Cancelling the palette dialog', () => {
     await cancelPaletteDialog(page);
 
     // The palette is as it was.
-    await assertPaletteOptions(page, ['Current colors', THREE_COLORS]);
+    await assertPaletteOptions(page, ['Використані кольори', THREE_COLORS]);
     await assertPaletteSwatches(page, [RED, GREEN, BLUE]);
 
     // So is what the dialog shows.
@@ -220,7 +220,7 @@ test.describe('Saving an edited palette', () => {
     await savePaletteDialog(page);
 
     // There's no other palette, and this one is updated and selected.
-    await assertPaletteOptions(page, ['Current colors', 'Renamed']);
+    await assertPaletteOptions(page, ['Використані кольори', 'Renamed']);
     await assertSelectedPalette(page, 'Renamed');
     await assertPaletteSwatches(page, [GREEN, BLUE]);
 
@@ -237,7 +237,7 @@ test.describe('Cloning the current colors', () => {
     await assertPaletteSwatches(page, []);
 
     // Edit the Current colors palette.
-    await assertSelectedPalette(page, 'Current colors');
+    await assertSelectedPalette(page, 'Використані кольори');
     await openEditPaletteDialog(page);
 
     await expect(getPaletteNameInput(page)).toHaveValue('Current colors clone');

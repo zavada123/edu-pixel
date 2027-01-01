@@ -79,7 +79,7 @@ function init(): void {
 
   const size = DefaultSizeController.getDefaultSize();
   const fps = Constants.DEFAULT.FPS;
-  const descriptor = new Descriptor("New Piskel", "");
+  const descriptor = new Descriptor("Новий малюнок", "");
   const piskel = new Piskel(size.width, size.height, fps, descriptor);
 
   const layer = new Layer("Layer 1");

@@ -397,7 +397,7 @@ test.describe('Layer operations', () => {
     // Bootstrap tooltip may move title to data-original-title
     const titleAttr = await opacityEl.getAttribute('data-original-title')
       ?? await opacityEl.getAttribute('title');
-    expect(titleAttr).toBe('Layer opacity (1)');
+    expect(titleAttr).toBe('Прозорість шару (1)');
     // Gold color = #ffd700 for opacity 1
     const color = await opacityEl.evaluate(el => el.style.color);
     expect(color).toBe('rgb(255, 215, 0)');
@@ -415,7 +415,7 @@ test.describe('Layer operations', () => {
     expect(color).toBe('rgb(255, 255, 255)');
 
     // Tooltip attribute reflects the new value
-    await expect(opacityEl).toHaveAttribute('data-original-title', 'Layer opacity (0.5)');
+    await expect(opacityEl).toHaveAttribute('data-original-title', 'Прозорість шару (0.5)');
   });
 
   test('should apply the opacity of the current layer to the preview but not to the canvas', { tag: ['@layers.opacity-rendering'] }, async ({ page }) => {
