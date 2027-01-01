@@ -26,6 +26,7 @@ import { SettingsController } from "./controller/settings/SettingsController";
 import { DefaultSizeController } from "./controller/settings/resize/DefaultSizeController";
 import { Frame } from "./model/Frame";
 import { Layer } from "./model/Layer";
+import { initEdu } from "./edu/edu";
 import { Piskel } from "./model/Piskel";
 import { RenderedFrame } from "./model/frame/RenderedFrame";
 import { Descriptor } from "./model/piskel/Descriptor";
@@ -280,6 +281,7 @@ function init(): void {
   drawingLoop.start();
 
   initTooltips_();
+  initEdu();
 
   $.subscribe(Events.EXTERNAL_PISKEL_READY, function () {
     const externalPiskel = window._externalPiskel;

@@ -1,3 +1,5 @@
+import { Events } from "@/Events";
+
 const stopPropagation = function (e: Event) {
   e.stopPropagation();
 };
@@ -41,5 +43,6 @@ export const FileUtils = {
     downloadLink.click();
     downloadLink.removeEventListener("click", stopPropagation);
     document.body.removeChild(downloadLink);
+    $.publish(Events.FILE_DOWNLOADED, filename);
   }
 };
