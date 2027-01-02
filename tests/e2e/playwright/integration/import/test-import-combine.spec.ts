@@ -299,11 +299,11 @@ test.describe('Anchor', () => {
     await assertWizardStep(page, 'adjust size');
 
     // Expanding resizes.
-    await expect(getWizardAnchorLabel(page)).toHaveText('Select resize anchor:');
+    await expect(getWizardAnchorLabel(page)).toHaveText('Вибери точку для зміни розміру:');
 
     // Keeping crops.
     await selectResizeOption(page, 'keep');
-    await expect(getWizardAnchorLabel(page)).toContainText('Select crop anchor:');
+    await expect(getWizardAnchorLabel(page)).toContainText('Вибери, звідки обрізати:');
   });
 
   test('should name what it does when the content is smaller', { tag: ['@import.adjust-anchor'] }, async ({ page }) => {
@@ -313,7 +313,7 @@ test.describe('Anchor', () => {
     ]);
     await assertWizardStep(page, 'adjust size');
 
-    await expect(getWizardAnchorLabel(page)).toHaveText('Select position anchor:');
+    await expect(getWizardAnchorLabel(page)).toHaveText('Вибери, де розмістити:');
   });
 });
 

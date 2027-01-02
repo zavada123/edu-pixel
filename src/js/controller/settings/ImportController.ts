@@ -161,7 +161,7 @@ export class ImportController extends AbstractSettingController {
   }
 
   onRestorePreviousSessionClick_(): void {
-    if (window.confirm("This will erase your current workspace. Continue ?")) {
+    if (window.confirm("Поточний малюнок буде стерто. Продовжити?")) {
       assertInitialized(app.backupService, "backupService").load();
       $.publish(Events.CLOSE_SETTINGS_DRAWER);
     }

@@ -287,7 +287,7 @@ export class FramesListController {
     newFrameButton.setAttribute("data-test-id", "add-frame-button");
     newFrameButton.innerHTML =
       '<div class="add-frame-action-icon icon-frame-plus-white">' +
-      '</div><div class="label">Add new frame</div>';
+      '</div><div class="label">Новий кадр</div>';
     this.previewList.appendChild(newFrameButton);
     this.addFrameTile = newFrameButton;
 
@@ -416,7 +416,7 @@ export class FramesListController {
     // Add tile count
     const tileCount = document.createElement("button");
     tileCount.setAttribute("rel", "tooltip");
-    tileCount.setAttribute("title", "Toggle for preview");
+    tileCount.setAttribute("title", "Показати в перегляді");
     tileCount.setAttribute("data-tile-number", String(tileNumber));
     tileCount.setAttribute("data-tile-action", ACTION.TOGGLE);
     tileCount.className = "tile-overlay tile-count toggle-frame-action";

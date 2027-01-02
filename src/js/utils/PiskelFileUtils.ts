@@ -9,9 +9,9 @@ import {
 
 export const PiskelFileUtils = {
   FAILURE: {
-    EMPTY: "No data found in piskel file",
-    INVALID: "Invalid piskel file, contact us on twitter @piskelapp",
-    DESERIALIZATION: "Piskel data deserialization failed"
+    EMPTY: "У файлі .piskel немає даних",
+    INVALID: "Файл .piskel пошкоджено",
+    DESERIALIZATION: "Не вдалося прочитати файл .piskel"
   },
 
   /**

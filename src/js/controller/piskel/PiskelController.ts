@@ -342,11 +342,11 @@ export class PiskelController {
   }
 
   generateLayerName_(): string {
-    let name = "Layer " + this.layerIdCounter;
+    let name = "Шар " + this.layerIdCounter;
     while (this.hasLayerForName_(name)) {
       this.layerIdCounter =
         assertInitialized(this.layerIdCounter, "layerIdCounter") + 1;
-      name = "Layer " + this.layerIdCounter;
+      name = "Шар " + this.layerIdCounter;
     }
     return name;
   }

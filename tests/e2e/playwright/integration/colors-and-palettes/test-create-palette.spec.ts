@@ -12,17 +12,17 @@ test.describe('Create palette', () => {
     await expect(page.locator('#dialog-container-wrapper.show')).toBeAttached({ timeout: 5000 });
 
     // Title
-    await expect(page.locator('.dialog-title')).toHaveText('Create Palette');
+    await expect(page.locator('.dialog-title')).toHaveText('Нова палітра');
 
     // Name input with empty value and placeholder
     const nameInput = page.locator('input[name="palette-name"]');
     await expect(nameInput).toBeAttached();
-    await expect(nameInput).toHaveValue('New palette');
-    await expect(nameInput).toHaveAttribute('placeholder', 'palette name ...');
+    await expect(nameInput).toHaveValue('Нова палітра');
+    await expect(nameInput).toHaveAttribute('placeholder', 'назва палітри…');
 
     // Import/download buttons
-    await expect(page.locator('.create-palette-import-button')).toHaveText('Import from file');
-    await expect(page.locator('.create-palette-download-button')).toHaveText('Download as file');
+    await expect(page.locator('.create-palette-import-button')).toHaveText('Імпорт з файлу');
+    await expect(page.locator('.create-palette-download-button')).toHaveText('Завантажити як файл');
 
     // Color picker with hex input defaulting to #000000
     await expect(page.locator('[data-model="hex"]')).toHaveValue('#000');
@@ -39,9 +39,9 @@ test.describe('Create palette', () => {
 
     // Action buttons (scoped to dialog)
     const dialog = page.locator('.dialog-create-palette');
-    await expect(dialog.locator('[data-action="cancel"]')).toHaveText('Cancel');
-    await expect(dialog.locator('[data-action="delete"]')).toHaveText('Delete');
-    await expect(dialog.locator('[data-action="submit"]')).toHaveText('Save');
+    await expect(dialog.locator('[data-action="cancel"]')).toHaveText('Скасувати');
+    await expect(dialog.locator('[data-action="delete"]')).toHaveText('Видалити');
+    await expect(dialog.locator('[data-action="submit"]')).toHaveText('Зберегти');
 
     // Colors list should have one default color (black)
     await expect(page.locator('.create-palette-color')).toHaveCount(1);
@@ -186,10 +186,10 @@ test.describe('Create palette', () => {
     await expect(page.locator('#dialog-container-wrapper.show')).toBeAttached({ timeout: 5000 });
 
     // Dialog should show "Create Palette" (cloning, not editing)
-    await expect(page.locator('.dialog-title')).toHaveText('Create Palette');
+    await expect(page.locator('.dialog-title')).toHaveText('Нова палітра');
 
     // Name should be "Current colors clone"
-    await expect(page.locator('input[name="palette-name"]')).toHaveValue('Current colors clone');
+    await expect(page.locator('input[name="palette-name"]')).toHaveValue('Копія використаних кольорів');
 
     // Should have the 2 current colors (red + green)
     const paletteColors = page.locator('.create-palette-color');

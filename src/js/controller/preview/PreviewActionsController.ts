@@ -173,13 +173,13 @@ export class PreviewActionsController {
 
     let validSizes;
     if (fullZoom < 1) {
-      this.disablePreviewSizeWidget_("No other option available");
+      this.disablePreviewSizeWidget_("Інших варіантів немає");
       validSizes = ["full"];
     } else if (fullZoom === 1) {
-      this.disablePreviewSizeWidget_("No other option available");
+      this.disablePreviewSizeWidget_("Інших варіантів немає");
       validSizes = ["original"];
     } else if (seamlessModeEnabled) {
-      this.disablePreviewSizeWidget_("Disabled in tile mode");
+      this.disablePreviewSizeWidget_("Недоступно в режимі мозаїки");
       validSizes = ["original"];
     } else {
       this.enablePreviewSizeWidget_();
@@ -301,7 +301,7 @@ export class PreviewActionsController {
     this.fpsRangeInput.value = String(0);
     // set proper value
     this.fpsRangeInput.value = String(fps);
-    this.fpsCounterDisplay.innerHTML = fps + " FPS";
+    this.fpsCounterDisplay.innerHTML = fps + " кадр/с";
   }
 
   toggleOnionSkin_(): void {

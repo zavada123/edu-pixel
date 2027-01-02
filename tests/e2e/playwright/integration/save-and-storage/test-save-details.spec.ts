@@ -71,7 +71,7 @@ const PIXEL_AT_1_0 = [
   '..........',
 ];
 
-const SAVED_MESSAGE = 'Successfully saved !';
+const SAVED_MESSAGE = 'Збережено!';
 
 /** Open the editor with an unsaved drawing, so that the title has a * */
 const openEditorWithDrawing = async (page: Page) => {
@@ -195,7 +195,7 @@ test.describe('Save feedback', () => {
     await getSaveInBrowserButton(page).click();
 
     // The rest of the message isn't checked: see docs/known-issues.md.
-    await assertNotification(page, 'Saving failed');
+    await assertNotification(page, 'Не вдалося зберегти');
 
     // The drawer stays open, with its buttons usable, and the sprite stays unsaved.
     await assertSettingsDrawerOpen(page, true);
@@ -210,7 +210,7 @@ test.describe('Save feedback', () => {
     await openSaveSettingsPanel(page);
     await testId(page, 'save-file-download-button').click();
 
-    await assertNotification(page, 'Saving failed : download refused');
+    await assertNotification(page, 'Не вдалося зберегти : download refused');
     await assertSettingsDrawerOpen(page, true);
     await expect(testId(page, 'save-file-download-button')).toBeEnabled();
     await assertSpriteTitle(page, 'Новий малюнок *');

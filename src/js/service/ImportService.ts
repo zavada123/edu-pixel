@@ -200,14 +200,14 @@ export class ImportService {
     frameSizeY: number,
     smoothing: boolean
   ): Piskel {
-    name = name || "Imported piskel";
+    name = name || "Імпортований малюнок";
     const frames = this.createFramesFromImages_(
       images,
       frameSizeX,
       frameSizeY,
       smoothing
     );
-    const layer = Layer.fromFrames("Layer 1", frames);
+    const layer = Layer.fromFrames("Шар 1", frames);
     const descriptor = new Descriptor(name, "");
     return Piskel.fromLayers([layer], Constants.DEFAULT.FPS, descriptor);
   }

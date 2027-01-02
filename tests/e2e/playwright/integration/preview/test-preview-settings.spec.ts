@@ -38,8 +38,8 @@ test.describe('Preview size options', () => {
     await openEditor(page);
     await createEmptySprite(page, 300, 300);
 
-    await assertPreviewSizesOffered(page, ['Full']);
-    await assertSelectedPreviewSize(page, 'Full');
+    await assertPreviewSizesOffered(page, ['Усе вікно']);
+    await assertSelectedPreviewSize(page, 'Усе вікно');
     await assertPreviewSizesDisabled(page, true);
 
     // The sprite is scaled down to fit in the preview area.
@@ -67,7 +67,7 @@ test.describe('Preview size options', () => {
     await openEditor(page);
     await createEmptySprite(page, 150, 150);
 
-    await assertPreviewSizesOffered(page, ['1x', 'Full']);
+    await assertPreviewSizesOffered(page, ['1x', 'Усе вікно']);
     await assertPreviewSizesDisabled(page, false);
   });
 
@@ -75,7 +75,7 @@ test.describe('Preview size options', () => {
     await openEditor(page);
     await createEmptySprite(page, 64, 64);
 
-    await assertPreviewSizesOffered(page, ['1x', '3x', 'Full']);
+    await assertPreviewSizesOffered(page, ['1x', '3x', 'Усе вікно']);
     await assertPreviewSizesDisabled(page, false);
   });
 
@@ -84,7 +84,7 @@ test.describe('Preview size options', () => {
     await openEditor(page);
     await createEmptySprite(page, 64, 64);
     await page.keyboard.press('Alt+3');
-    await assertSelectedPreviewSize(page, 'Full');
+    await assertSelectedPreviewSize(page, 'Усе вікно');
 
     // Change to a sprite that doesn't offer it.
     await createEmptySprite(page, 100, 100);
@@ -105,12 +105,12 @@ test.describe('Preview settings across sessions', () => {
     // Select Full on the default sprite of 32 pixels.
     await openEditor(page);
     await page.keyboard.press('Alt+3');
-    await assertSelectedPreviewSize(page, 'Full');
+    await assertSelectedPreviewSize(page, 'Усе вікно');
     await assertPreviewImageWidth(page, 200);
 
     // A new session uses it too.
     const secondSession = await openEditorInNewPage(page);
-    await assertSelectedPreviewSize(secondSession, 'Full');
+    await assertSelectedPreviewSize(secondSession, 'Усе вікно');
     await assertPreviewImageWidth(secondSession, 200);
   });
 

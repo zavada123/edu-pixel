@@ -41,8 +41,7 @@ export class BeforeUnloadService {
     if (
       assertInitialized(app.savedStatusService, "savedStatusService").isDirty()
     ) {
-      const confirmationMessage =
-        "Your current sprite has unsaved changes. Are you sure you want to quit?";
+      const confirmationMessage = "У малюнку є незбережені зміни. Точно вийти?";
 
       evt = evt || window.event;
       if (evt) {

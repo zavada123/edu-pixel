@@ -111,7 +111,7 @@ export class SelectSession {
       this.backupsController.backupsData.selectedSession = sessionId;
       this.backupsController.next();
     } else if (action == "delete") {
-      if (window.confirm("Are you sure you want to delete this session?")) {
+      if (window.confirm("Точно видалити цей сеанс?")) {
         const sessionItem = (evt.target as HTMLElement).closest(
           ".session-item"
         );

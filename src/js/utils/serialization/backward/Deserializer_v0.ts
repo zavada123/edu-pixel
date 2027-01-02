@@ -21,7 +21,7 @@ export class Deserializer_v0 {
       return Frame.fromPixelGrid(grid);
     });
     const descriptor = new Descriptor("Deserialized piskel", "");
-    const layer = Layer.fromFrames("Layer 1", frames);
+    const layer = Layer.fromFrames("Шар 1", frames);
 
     this.callback_(
       Piskel.fromLayers([layer], Constants.DEFAULT.FPS, descriptor)

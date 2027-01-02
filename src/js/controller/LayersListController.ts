@@ -87,7 +87,7 @@ export class LayersListController {
 
   createButtonTooltips_(): void {
     const addTooltip = TooltipFormatter.format("Новий шар", undefined, [
-      { key: "shift", description: "Clone current layer" }
+      { key: "shift", description: "Копія шару" }
     ]);
     const addButton = Dom.getElement<HTMLElement>(
       '[data-action="add"]',
@@ -96,7 +96,7 @@ export class LayersListController {
     addButton.setAttribute("title", addTooltip);
 
     const moveDownTooltip = TooltipFormatter.format("Шар нижче", undefined, [
-      { key: "shift", description: "Move to the bottom" }
+      { key: "shift", description: "У самий низ" }
     ]);
     const moveDownButton = Dom.getElement<HTMLElement>(
       '[data-action="down"]',
@@ -105,7 +105,7 @@ export class LayersListController {
     moveDownButton.setAttribute("title", moveDownTooltip);
 
     const moveUpTooltip = TooltipFormatter.format("Шар вище", undefined, [
-      { key: "shift", description: "Move to the top" }
+      { key: "shift", description: "У самий верх" }
     ]);
     const moveUpButton = Dom.getElement<HTMLElement>(
       '[data-action="up"]',
@@ -115,8 +115,8 @@ export class LayersListController {
   }
 
   initToggleLayerPreview_(): void {
-    const descriptors = [{ description: "Opacity defined in PREFERENCES" }];
-    const helpText = "Preview all layers";
+    const descriptors = [{ description: "Прозорість задано в НАЛАШТУВАННЯХ" }];
+    const helpText = "Показати всі шари";
 
     assertInitialized(app.shortcutService, "shortcutService").registerShortcut(
       this.layerPreviewShortcut,
@@ -277,7 +277,7 @@ export class LayersListController {
       const layerIndex = parseInt(String(index), 10);
       const layer = this.piskelController.getLayerAt(layerIndex);
       const opacity = window.prompt(
-        "Set layer opacity (value between 0 and 1)",
+        "Прозорість шару (число від 0 до 1)",
         String(layer.getOpacity())
       );
       this.piskelController.setLayerOpacityAt(layerIndex, opacity);

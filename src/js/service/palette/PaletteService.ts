@@ -43,7 +43,7 @@ export class PaletteService {
     this.savePalettes_(palettes);
 
     $.publish(Events.SHOW_NOTIFICATION, [
-      { content: "Palette " + palette.name + " successfully saved !" }
+      { content: "Палітру " + palette.name + " збережено!" }
     ]);
     window.setTimeout(function () {
       $.publish(Events.HIDE_NOTIFICATION);

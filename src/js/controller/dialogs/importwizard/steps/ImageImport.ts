@@ -230,7 +230,7 @@ export class ImageImport extends AbstractImportStep {
     );
     const invalidField = fields.find((field) => !field.isValid());
     const reason = invalidField
-      ? 'Fix fields for "' + this.getSectionName_(invalidField) + '"'
+      ? "Виправ поля в розділі «" + this.getSectionName_(invalidField) + "»"
       : "";
     // Bootstrap reads the tooltip's text from data-original-title when it shows.
     wrapper.setAttribute("data-original-title", reason);

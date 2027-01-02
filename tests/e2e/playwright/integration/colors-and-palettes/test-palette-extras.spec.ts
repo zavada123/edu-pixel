@@ -34,7 +34,7 @@ test.describe('Palette extras — edit and delete', () => {
 
     // The edit button opens the dialog on it.
     await openEditPaletteDialog(page);
-    await expect(page.locator('.dialog-title')).toHaveText('Edit Palette');
+    await expect(page.locator('.dialog-title')).toHaveText('Змінити палітру');
     await expect(getPaletteNameInput(page)).toHaveValue('Edit Test');
     await assertPaletteDialogColors(page, [RED, GREEN]);
 

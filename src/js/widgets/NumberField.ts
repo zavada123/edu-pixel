@@ -75,7 +75,7 @@ export class NumberField {
     const message =
       this.max === Infinity
         ? this.min + " or more (no decimals)"
-        : "From " + this.min + " to " + this.max + " (no decimals)";
+        : "Від " + this.min + " до " + this.max + " (ціле число)";
     const field = Template.createFromHTML(
       Template.getAndReplace("number-field-template", {
         name,

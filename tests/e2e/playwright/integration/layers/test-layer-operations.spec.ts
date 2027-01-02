@@ -237,17 +237,17 @@ test.describe('Layer operations', () => {
     await setPiskelFromGrid(page, gridFromRows(EMPTY_10X10));
     await getAddLayerButton(page).click();
     await getAddLayerButton(page).click();
-    await assertLayerNames(page, ['Layer 2', 'Layer 1', 'Base layer']);
+    await assertLayerNames(page, ['Шар 2', 'Шар 1', 'Base layer']);
     await assertCurrentLayer(page, 2);
 
     // Shift moves the layer to the bottom, past both other layers.
     await getMoveLayerDownButton(page).click({ modifiers: ['Shift'] });
-    await assertLayerNames(page, ['Layer 1', 'Base layer', 'Layer 2']);
+    await assertLayerNames(page, ['Шар 1', 'Base layer', 'Шар 2']);
     await assertCurrentLayer(page, 0);
 
     // And back to the top.
     await getMoveLayerUpButton(page).click({ modifiers: ['Shift'] });
-    await assertLayerNames(page, ['Layer 2', 'Layer 1', 'Base layer']);
+    await assertLayerNames(page, ['Шар 2', 'Шар 1', 'Base layer']);
     await assertCurrentLayer(page, 2);
   });
 
@@ -344,7 +344,7 @@ test.describe('Layer operations', () => {
 
     // Merge it down: green wins where the pixels overlap, and the name is the upper layer's.
     await getMergeLayerButton(page).click();
-    await assertLayerNames(page, ['Layer 1']);
+    await assertLayerNames(page, ['Шар 1']);
     await assertColorRows(page, [
       'RGG.......',
       '..........',
@@ -530,7 +530,7 @@ test.describe('Layer operations', () => {
     // Add a layer: it goes above the first one, so it comes first in the list.
     await getAddLayerButton(page).click();
     await assertCurrentLayer(page, 1);
-    await assertLayerNames(page, ['Layer 1', 'Base layer']);
+    await assertLayerNames(page, ['Шар 1', 'Base layer']);
     await expect(getLayerItems(page).first()).toHaveClass(/current-layer-item/);
 
     // Draw: only the highlighted top layer changes.
@@ -553,14 +553,14 @@ test.describe('Layer operations', () => {
     await setPiskelFromGrid(page, gridFromRows(PIXEL_AT_0_0));
     await getAddLayerButton(page).click();
     await assertCurrentLayer(page, 1);
-    await assertLayerNames(page, ['Layer 1', 'Base layer']);
+    await assertLayerNames(page, ['Шар 1', 'Base layer']);
 
     // Select the bottom layer and duplicate it.
     await selectBottomLayer(page);
     await duplicateCurrentLayer(page);
 
     // The copy sits between the bottom layer and the top layer, and is selected.
-    await assertLayerNames(page, ['Layer 1', 'Base layer (clone)', 'Base layer']);
+    await assertLayerNames(page, ['Шар 1', 'Base layer (clone)', 'Base layer']);
     await assertCurrentLayer(page, 1);
 
     // It has the pixels of the original, and the other layers didn't change.
@@ -752,12 +752,12 @@ test.describe('Layer operations', () => {
     {
       name: 'adding a layer',
       change: (page) => getAddLayerButton(page).click(),
-      assertChanged: (page) => assertLayerNames(page, ['Layer 2', 'Layer 1', 'Base layer']),
+      assertChanged: (page) => assertLayerNames(page, ['Шар 2', 'Шар 1', 'Base layer']),
     },
     {
       name: 'duplicating a layer',
       change: duplicateCurrentLayer,
-      assertChanged: (page) => assertLayerNames(page, ['Layer 1 (clone)', 'Layer 1', 'Base layer']),
+      assertChanged: (page) => assertLayerNames(page, ['Шар 1 (clone)', 'Шар 1', 'Base layer']),
     },
     {
       name: 'renaming a layer',
@@ -767,12 +767,12 @@ test.describe('Layer operations', () => {
     {
       name: 'moving a layer',
       change: (page) => getMoveLayerDownButton(page).click(),
-      assertChanged: (page) => assertLayerNames(page, ['Base layer', 'Layer 1']),
+      assertChanged: (page) => assertLayerNames(page, ['Base layer', 'Шар 1']),
     },
     {
       name: 'merging a layer down',
       change: (page) => getMergeLayerButton(page).click(),
-      assertChanged: (page) => assertLayerNames(page, ['Layer 1']),
+      assertChanged: (page) => assertLayerNames(page, ['Шар 1']),
     },
     {
       name: 'deleting a layer',
@@ -801,7 +801,7 @@ test.describe('Layer operations', () => {
 
       // Undo reverts the operation only: the pixel drawn before it is still there.
       await undo(page);
-      await assertLayerNames(page, ['Layer 1', 'Base layer']);
+      await assertLayerNames(page, ['Шар 1', 'Base layer']);
       await assertTopLayerOpacity(page, 1);
       await waitForGrid(page, 10, 10, PIXEL_AT_0_0, { layerIndex: 0 });
       await waitForGrid(page, 10, 10, PIXEL_AT_1_1, { layerIndex: 1 });

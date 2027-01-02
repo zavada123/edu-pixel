@@ -34,14 +34,14 @@ export class BrowseLocalController extends AbstractDialogController {
     const action = (evt.target as HTMLElement).getAttribute("data-action");
     const name = (evt.target as HTMLElement).getAttribute("data-name");
     if (action === "load") {
-      if (window.confirm("This will erase your current piskel. Continue ?")) {
+      if (window.confirm("Поточний малюнок буде стерто. Продовжити?")) {
         assertInitialized(this.service_, "service_").load(String(name));
         this.closeDialog();
       }
     } else if (action === "delete") {
       if (
         window.confirm(
-          "This will permanently DELETE this piskel from your computer. Continue ?"
+          "Малюнок буде НАЗАВЖДИ видалено з комп'ютера. Продовжити?"
         )
       ) {
         assertInitialized(this.service_, "service_").remove(String(name));

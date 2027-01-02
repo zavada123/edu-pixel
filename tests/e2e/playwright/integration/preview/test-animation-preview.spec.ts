@@ -94,7 +94,7 @@ test.describe("Preview actions", () => {
     // Start from Full.
     await openEditor(page);
     await page.keyboard.press("Alt+3");
-    await assertSelectedPreviewSize(page, 'Full');
+    await assertSelectedPreviewSize(page, 'Усе вікно');
 
     await clickPreviewSizeButton(page, "1x");
     await assertSelectedPreviewSize(page, '1x');
@@ -105,7 +105,7 @@ test.describe("Preview actions", () => {
     await openEditor(page);
 
     await clickPreviewSizeButton(page, "full");
-    await assertSelectedPreviewSize(page, 'Full');
+    await assertSelectedPreviewSize(page, 'Усе вікно');
     await assertPreviewImageWidth(page, 200);
   });
 
@@ -113,7 +113,7 @@ test.describe("Preview actions", () => {
     // Start from Full.
     await openEditor(page);
     await page.keyboard.press("Alt+3");
-    await assertSelectedPreviewSize(page, 'Full');
+    await assertSelectedPreviewSize(page, 'Усе вікно');
 
     await page.keyboard.press("Alt+1");
     await assertSelectedPreviewSize(page, '1x');
@@ -132,7 +132,7 @@ test.describe("Preview actions", () => {
     await openEditor(page);
 
     await page.keyboard.press("Alt+3");
-    await assertSelectedPreviewSize(page, 'Full');
+    await assertSelectedPreviewSize(page, 'Усе вікно');
     await assertPreviewImageWidth(page, 200);
   });
 

@@ -173,9 +173,7 @@ export class GifExportController extends AbstractSettingController {
     let transparentColor = ColorUtils.getUnusedColor(currentColors);
 
     if (!transparentColor) {
-      console.error(
-        "Unable to find unused color to use as transparent color in the current sprite"
-      );
+      console.error("У малюнку немає вільного кольору для прозорості");
       transparentColor = MAGIC_PINK;
     }
 

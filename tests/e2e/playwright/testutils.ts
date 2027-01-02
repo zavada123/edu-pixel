@@ -1785,7 +1785,7 @@ export const assertPreviewAreaSize = async (
 
 /** Check the FPS of the sprite, from the display and the slider below the preview */
 export const assertFps = async (page: Page, fps: number): Promise<void> => {
-  await expect(testId(page, "fps-display")).toHaveText(`${fps} FPS`);
+  await expect(testId(page, "fps-display")).toHaveText(`${fps} кадр/с`);
   await expect(testId(page, "fps-slider")).toHaveValue(String(fps));
 };
 
@@ -1964,7 +1964,7 @@ export const assertNoNotificationAppears = async (page: Page): Promise<void> => 
 
 /** Dismiss the notification with its close button */
 export const closeNotification = async (page: Page): Promise<void> => {
-  await page.locator("#user-message").getByTitle("Close message").click();
+  await page.locator("#user-message").getByTitle("Закрити повідомлення").click();
 };
 
 /** A file that a test can drop on the editor or pick in a file chooser */
@@ -2183,7 +2183,7 @@ export const assertNoResizeOptions = async (page: Page): Promise<void> => {
 /** Check the warning shown when keeping the size will crop the content */
 export const assertCropWarning = async (page: Page): Promise<void> => {
   await expect(page.locator(".current-step .import-resize-warning")).toHaveText(
-    "Imported content will be cropped!"
+    "Імпортований вміст буде обрізано!"
   );
 };
 
@@ -3090,7 +3090,7 @@ export const assertBackupSessions = async (
 /** Check the message of the Browse Backups dialog when there's no backup at all */
 export const assertNoBackupSession = async (page: Page): Promise<void> => {
   await expect(page.locator(".session-list-empty")).toHaveText(
-    "No session found ..."
+    "Сеансів не знайдено…"
   );
 };
 
@@ -3313,7 +3313,7 @@ export const assertSizeFieldInvalid = (
     fieldName,
     `${fieldName}-error`,
     invalid,
-    "From 1 to 4096 (no decimals)"
+    "Від 1 до 4096 (ціле число)"
   );
 
 /** Check the open tooltip shows this text, or that no tooltip is open (null) */
@@ -3642,7 +3642,7 @@ export const assertUnsupportedBrowserWarning = async (
 ): Promise<void> => {
   await assertDialogOpen(page, "unsupported-browser");
   await expect(page.locator("#dialog-container")).toContainText(
-    "is not supported"
+    "не підтримується"
   );
   await expect(page.locator("#current-user-agent")).toHaveText(browserName);
 };

@@ -109,7 +109,7 @@ export class ShortcutService {
     if (isForbiddenKey) {
       $.publish(Events.SHOW_NOTIFICATION, [
         {
-          content: "Key cannot be remapped (" + keyAsString + ")",
+          content: "Цю клавішу не можна змінити (" + keyAsString + ")",
           hideDelay: 5000
         }
       ]);
@@ -125,7 +125,7 @@ export class ShortcutService {
       if (s.removeKeys([key])) {
         $.publish(Events.SHOW_NOTIFICATION, [
           {
-            content: "Shortcut key removed for " + s.getId(),
+            content: "Клавішу знято з дії: " + s.getId(),
             hideDelay: 5000
           }
         ]);

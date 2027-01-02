@@ -1,7 +1,7 @@
 <script type="text/template" id="templates/dialogs/import.html">
   <div class="dialog-wrapper">
     <h3 class="dialog-head">
-      Import and Merge
+      Імпорт і поєднання
       <span class="dialog-close">X</span>
     </h3>
     <div class="dialog-content import-wizard-container"></div>
@@ -12,7 +12,7 @@
 <div class="import-step-container import-image-container">
   <form action="" method="POST" name="import-image-form">
     <div class="import-section">
-      <span class="dialog-section-title">Name :</span><span class="import-image-file-name"></span>
+      <span class="dialog-section-title">Назва:</span><span class="import-image-file-name"></span>
     </div>
     <div class="import-section">
       <div class="import-section-preview"></div>
@@ -20,39 +20,39 @@
     <div class="import-section">
       <label class="dialog-section-radio-label">
         <input class="dialog-section-radio" name="import-type" value="single" type="radio" checked="checked">
-        Import as single image
+        Імпортувати як одну картинку
       </label>
     </div>
     <div class="import-section import-subsection">
-      <span class="dialog-section-title">Resize to</span>
+      <span class="dialog-section-title">Змінити розмір до</span>
       <span data-number-field="resize-width" data-input-class="import-size-field" data-input-test-id="import-resize-width"></span>x
       <span data-number-field="resize-height" data-input-class="import-size-field" data-input-test-id="import-resize-height"></span>
     </div>
     <div class="import-section import-subsection">
-      <span class="import-section-title">Smooth resize</span>
+      <span class="import-section-title">Згладжувати при зміні розміру</span>
       <input type="checkbox" class="checkbox-fix" checked="checked" name="smooth-resize-checkbox" value="1"/>
     </div>
     <div class="import-section">
       <label class="dialog-section-radio-label">
         <input class="dialog-section-radio" name="import-type" value="sheet" type="radio">
-        Import as spritesheet
+        Імпортувати як спрайт-лист
       </label>
     </div>
     <div class="import-section import-subsection">
-      <span class="dialog-section-title">Frame size</span>
+      <span class="dialog-section-title">Розмір кадру</span>
       <span data-number-field="frame-size-x" data-input-class="import-size-field" data-input-test-id="import-frame-size-x"></span>x
       <span data-number-field="frame-size-y" data-input-class="import-size-field" data-input-test-id="import-frame-size-y"></span>
     </div>
     <div class="import-section import-subsection">
-      <span class="dialog-section-title">Offset</span>
+      <span class="dialog-section-title">Зсув</span>
       <span data-number-field="frame-offset-x" data-input-class="import-size-field" data-input-test-id="import-frame-offset-x"></span>x
       <span data-number-field="frame-offset-y" data-input-class="import-size-field" data-input-test-id="import-frame-offset-y"></span>
     </div>
   </form>
   <div class="import-step-buttons">
-    <button class="import-back-button button">back</button>
+    <button class="import-back-button button">назад</button>
     <!-- A disabled button gets no mouse events: the wrapper holds the tooltip saying why it's disabled. -->
-    <span class="import-next-wrapper" rel="tooltip" data-placement="top" data-original-title="" data-test-id="import-next-wrapper"><button class="import-next-button button button-primary">next</button></span>
+    <span class="import-next-wrapper" rel="tooltip" data-placement="top" data-original-title="" data-test-id="import-next-wrapper"><button class="import-next-button button button-primary">далі</button></span>
   </div>
 </div>
 </script>
@@ -66,20 +66,20 @@
 
   <div class="import-step-content">
     <div class="import-mode">
-      <div class="import-mode-title">How do you want to import the new content?</div>
+      <div class="import-mode-title">Як додати новий вміст?</div>
       <div class="import-mode-section">
-        <span class="import-mode-section-description">Combine with your sprite</span>
-        <button class="import-mode-merge-button button-primary button">Combine</button>
+        <span class="import-mode-section-description">Поєднати з твоїм малюнком</span>
+        <button class="import-mode-merge-button button-primary button">Поєднати</button>
       </div>
       <div class="import-mode-section">
-        <span class="import-mode-section-description">Replace your sprite</span>
-        <button class="import-mode-replace-button button-primary button">Replace</button>
+        <span class="import-mode-section-description">Замінити твій малюнок</span>
+        <button class="import-mode-replace-button button-primary button">Замінити</button>
       </div>
     </div>
 
     <div class="import-step-buttons">
-      <button class="import-back-button button">back</button>
-      <button style="display: none" class="import-next-button button button-primary">next</button>
+      <button class="import-back-button button">назад</button>
+      <button style="display: none" class="import-next-button button button-primary">далі</button>
     </div>
   </div>
 </div>
@@ -87,15 +87,15 @@
 
 <script type="text/template" id="import-meta-content">
   <div class="import-name">
-    <span class="import-meta-label">Name</span>
+    <span class="import-meta-label">Назва</span>
     <span class="import-meta-value" title="{{name}}">{{name}}</span>
   </div>
   <div class="import-dimensions">
-    <span class="import-meta-label">Dimensions</span>
+    <span class="import-meta-label">Розмір</span>
     <span class="import-meta-value">{{dimensions}}</span>
   </div>
   <div class="import-frames">
-    <span class="import-meta-label">Frames</span>
+    <span class="import-meta-label">Кадри</span>
     <span class="import-meta-value">{{frames}}</span>
   </div>
   <div class="import-layers">
@@ -119,8 +119,8 @@
       <div class="import-resize-anchor-container"></div>
     </div>
     <div class="import-step-buttons">
-      <button class="import-back-button button">back</button>
-      <button class="import-next-button button button-primary">next</button>
+      <button class="import-back-button button">назад</button>
+      <button class="import-next-button button button-primary">далі</button>
     </div>
   </div>
 </div>
@@ -129,7 +129,7 @@
 <script type="text/template" id="import-resize-bigger-partial">
 <div class="import-resize-bigger">
   <div class="import-resize-section">
-    The imported image is bigger than the current sprite.
+    Імпортована картинка більша за поточний малюнок.
   </div>
   <div class="import-resize-section">
     <label class="import-resize-option">
@@ -160,24 +160,24 @@
   </div>
 
   <div class="import-step-content">
-    <div>Select the insertion frame:</div>
+    <div>Вибери кадр, куди вставити:</div>
     <div class="insert-frame-preview"></div>
     <div class="insert-mode-container">
       <div class="insert-mode-option-label">
-        Insert imported frames:
+        Вставити імпортовані кадри:
       </div>
       <label class="insert-mode-option">
         <input type="radio" name="insert-mode" id="insert-mode-add" value="add" checked="checked"/>
-        <span>as new frames</span>
+        <span>як нові кадри</span>
       </label>
       <label class="insert-mode-option">
         <input type="radio" name="insert-mode" id="insert-mode-insert" value="insert"/>
-        <span>in existing frames</span>
+        <span>в наявні кадри</span>
       </label>
     </div>
     <div class="import-step-buttons">
-      <button class="import-back-button button">back</button>
-      <button class="import-next-button button button-primary">import</button>
+      <button class="import-back-button button">назад</button>
+      <button class="import-next-button button button-primary">імпортувати</button>
     </div>
   </div>
 </div>

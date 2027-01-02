@@ -309,7 +309,7 @@ test.describe('Combining', () => {
     await combineInWizard(page);
 
     // The first imported layer, just above the existing one, is the current layer.
-    await assertLayerNames(page, ['Layer 1 (imported)', 'Base layer (imported)', 'Base layer']);
+    await assertLayerNames(page, ['Шар 1 (imported)', 'Base layer (imported)', 'Base layer']);
     await assertCurrentLayer(page, 1);
   });
 });
