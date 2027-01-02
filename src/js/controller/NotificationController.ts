@@ -23,7 +23,8 @@ export class NotificationController {
     message.className = "user-message";
     message.innerHTML = messageInfo.content;
     message.innerHTML =
-      message.innerHTML + '<div title="Close message" class="close">x</div>';
+      message.innerHTML +
+      '<div title="Закрити повідомлення" class="close">x</div>';
     document.body.appendChild(message);
 
     Dom.getElement<HTMLElement>(".close", message).addEventListener(

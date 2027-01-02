@@ -115,7 +115,7 @@ test.describe('Importing in the palette dialog', () => {
     // A message gives the number of colors, and the dialog is unchanged.
     await assertNotification(page, 'Could not import palette : Too many colors : 257');
     await assertPaletteDialogColors(page, [BLACK]);
-    await expect(getPaletteNameInput(page)).toHaveValue('New palette');
+    await expect(getPaletteNameInput(page)).toHaveValue('Нова палітра');
   });
 
   test('should accept an image with 256 colors', { tag: ['@colors-and-palettes.import-image-limit'] }, async ({ page }) => {
@@ -185,7 +185,7 @@ test.describe('Palette messages', () => {
     await getPaletteNameInput(page).fill('My colors');
     await savePaletteDialog(page);
 
-    await assertNotification(page, 'Palette My colors successfully saved !');
+    await assertNotification(page, 'Палітру My colors збережено!');
   });
 
   test('should show an error for a palette file that can not be read', { tag: ['@colors-and-palettes.messages'] }, async ({ page }) => {
@@ -197,7 +197,7 @@ test.describe('Palette messages', () => {
     // checked: see docs/known-issues.md.
     await assertNotification(page, 'Could not import palette');
     await assertPaletteDialogColors(page, [BLACK]);
-    await expect(getPaletteNameInput(page)).toHaveValue('New palette');
+    await expect(getPaletteNameInput(page)).toHaveValue('Нова палітра');
   });
 });
 

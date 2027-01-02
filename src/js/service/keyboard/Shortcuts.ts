@@ -35,7 +35,7 @@ export const Shortcuts: ShortcutsDefinition = {
     PEN: createShortcut("tool-pen", "Олівець", "P"),
     MIRROR_PEN: createShortcut(
       "tool-vertical-mirror-pen",
-      "Vertical mirror pen tool",
+      "Дзеркальне перо",
       "V"
     ),
     PAINT_BUCKET: createShortcut("tool-paint-bucket", "Заливка", "B"),
@@ -80,12 +80,12 @@ export const Shortcuts: ShortcutsDefinition = {
     DECREASE_ZOOM: createShortcut("decrease-zoom", "Зменшити", "-"),
     INCREASE_PENSIZE: createShortcut(
       "increase-pensize",
-      "Increase pen size",
+      "Збільшити товщину пензля",
       "]"
     ),
     DECREASE_PENSIZE: createShortcut(
       "decrease-pensize",
-      "Decrease pen size",
+      "Зменшити товщину пензля",
       "["
     ),
     UNDO: createShortcut("undo", "Скасувати", "ctrl+Z"),
@@ -104,17 +104,17 @@ export const Shortcuts: ShortcutsDefinition = {
     ]),
     X1_PREVIEW: createShortcut(
       "x1-preview",
-      "Select original size preview",
+      "Перегляд у справжньому розмірі",
       "alt+1"
     ),
     BEST_PREVIEW: createShortcut(
       "best-preview",
-      "Select best size preview",
+      "Перегляд у найкращому розмірі",
       "alt+2"
     ),
     FULL_PREVIEW: createShortcut(
       "full-preview",
-      "Select full size preview",
+      "Перегляд на все вікно",
       "alt+3"
     ),
     ONION_SKIN: createShortcut(
@@ -134,28 +134,36 @@ export const Shortcuts: ShortcutsDefinition = {
     ),
     MERGE_ANIMATION: createShortcut(
       "import-animation",
-      "Open merge animation popup",
+      "Відкрити вікно поєднання анімацій",
       "ctrl+shift+M"
     ),
-    CLOSE_POPUP: createShortcut("close-popup", "Close an opened popup", "ESC"),
-    OFFSET_UP: createShortcut("move-up", "Move viewport up", "shift+up"),
+    CLOSE_POPUP: createShortcut("close-popup", "Закрити відкрите вікно", "ESC"),
+    OFFSET_UP: createShortcut("move-up", "Посунути полотно вгору", "shift+up"),
     OFFSET_RIGHT: createShortcut(
       "move-right",
-      "Move viewport right",
+      "Посунути полотно праворуч",
       "shift+right"
     ),
     OFFSET_DOWN: createShortcut(
       "move-down",
-      "Move viewport down",
+      "Посунути полотно вниз",
       "shift+down"
     ),
-    OFFSET_LEFT: createShortcut("move-left", "Move viewport left", "shift+left")
+    OFFSET_LEFT: createShortcut(
+      "move-left",
+      "Посунути полотно ліворуч",
+      "shift+left"
+    )
   },
 
   STORAGE: {
     SAVE: createShortcut("save", "Зберегти малюнок", "ctrl+S"),
-    OPEN: createShortcut("open", "(desktop) Open a .piskel file", "ctrl+O"),
-    SAVE_AS: createShortcut("save-as", "(desktop) Save as new", "ctrl+shift+S")
+    OPEN: createShortcut("open", "(програма) Відкрити файл .piskel", "ctrl+O"),
+    SAVE_AS: createShortcut(
+      "save-as",
+      "(програма) Зберегти як новий",
+      "ctrl+shift+S"
+    )
   },
 
   COLOR: {
@@ -163,22 +171,18 @@ export const Shortcuts: ShortcutsDefinition = {
     RESET: createShortcut("reset-colors", "Кольори за замовчуванням", "D"),
     CREATE_PALETTE: createShortcut(
       "create-palette",
-      "Open the palette creation popup",
+      "Створити палітру",
       "alt+P"
     ),
     PREVIOUS_COLOR: createShortcut(
       "previous-color",
-      "Select the previous color in the current palette",
+      "Попередній колір палітри",
       "<"
     ),
-    NEXT_COLOR: createShortcut(
-      "next-color",
-      "Select the next color in the current palette",
-      ">"
-    ),
+    NEXT_COLOR: createShortcut("next-color", "Наступний колір палітри", ">"),
     SELECT_COLOR: createShortcut(
       "select-color",
-      "Select a palette color in the current palette",
+      "Вибрати колір палітри за номером",
       "123456789".split(""),
       "1 to 9"
     )

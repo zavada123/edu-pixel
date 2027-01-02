@@ -1,7 +1,7 @@
 import test, { expect } from "@playwright/test";
 import { assertSizeFieldInvalid, assertSpriteSize, assertTooltip, isSettingsDrawerExpanded, moveMouseAway, openEditor, openResizeSettingsPanel, testId } from "../../testutils";
 
-const SIZE_MESSAGE = "From 1 to 4096 (no decimals)";
+const SIZE_MESSAGE = "Від 1 до 4096 (ціле число)";
 
 test('Test an invalid resize size is shown and disables the Resize button', { tag: ['@settings.resize-invalid', '@settings.resize-ratio'] }, async ({ page }) => {
   const errors: Error[] = [];

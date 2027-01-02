@@ -1,9 +1,14 @@
 #!/usr/bin/env node
 
 /**
- * Puts the Ukrainian text of scripts/edu/uk.json into the editor: in the HTML
- * templates every occurrence of a phrase, in src/js only a whole string
- * literal ("Pen tool"). Run it again after an update from upstream Piskel.
+ * Puts the Ukrainian text into the editor. Run it again after an update from
+ * upstream Piskel.
+ *
+ * - scripts/edu/uk.json: in the HTML templates every occurrence of a phrase,
+ *   in src/js only a whole string literal ("Pen tool").
+ * - scripts/edu/uk-html.json: in the HTML templates only a whole text node or
+ *   a whole title, placeholder, data-initial-title or value attribute, with
+ *   its spaces made single. This is safe for short words such as "Name".
  */
 
 const fs = require("fs");
@@ -13,6 +18,23 @@ const ROOT = path.resolve(__dirname, "..", "..");
 const phrases = Object.entries(require("./uk.json")).sort(
   (a, b) => b[0].length - a[0].length
 );
+
+const exact = require("./uk-html.json");
+const ATTRIBUTES = /\b(title|placeholder|data-initial-title|value)="([^"]*)"/g;
+const normal = (text) => text.replace(/\s+/g, " ").trim();
+
+function translateExact(html) {
+  const nodes = html.replace(/>([^<>]+)</g, (match, node) => {
+    const ukrainian = exact[normal(node)];
+    return ukrainian === undefined
+      ? match
+      : ">" + node.replace(node.trim(), ukrainian) + "<";
+  });
+  return nodes.replace(ATTRIBUTES, (match, name, value) => {
+    const ukrainian = exact[normal(value)];
+    return ukrainian === undefined ? match : name + '="' + ukrainian + '"';
+  });
+}
 
 function walk(dir, files = []) {
   for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
@@ -35,6 +57,9 @@ function translate(file, quote) {
     text = quote
       ? text.split('"' + english + '"').join('"' + ukrainian + '"')
       : text.split(english).join(ukrainian);
+  }
+  if (!quote) {
+    text = translateExact(text);
   }
   if (text !== before) {
     fs.writeFileSync(file, text);

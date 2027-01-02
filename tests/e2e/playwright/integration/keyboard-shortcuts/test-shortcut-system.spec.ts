@@ -173,7 +173,7 @@ test.describe('Keys that cannot be remapped', () => {
       await remapShortcut(page, 'tool-pen', press);
 
       // A notification says no, and the pen keeps its key.
-      await assertNotification(page, `Key cannot be remapped (${shown})`);
+      await assertNotification(page, `Цю клавішу не можна змінити (${shown})`);
       await assertShortcutKey(page, 'tool-pen', 'P');
       await assertShortcutDescription(page, 'tool-pen', 'Олівець');
     });

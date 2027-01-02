@@ -82,7 +82,7 @@ function init(): void {
   const descriptor = new Descriptor("Новий малюнок", "");
   const piskel = new Piskel(size.width, size.height, fps, descriptor);
 
-  const layer = new Layer("Layer 1");
+  const layer = new Layer("Шар 1");
   const frame = new Frame(size.width, size.height);
 
   layer.addFrame(frame);

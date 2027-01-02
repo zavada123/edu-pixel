@@ -17,12 +17,23 @@ const dimensionInfoPattern =
 
 const replace = Template.replace;
 
-// Helper to return "X items" or "1 item" if X is 1.
-const pluralize = function (word: string, count: number) {
-  if (count === 1) {
-    return "1 " + word;
+type WordForms = readonly [one: string, few: string, many: string];
+
+const ROW_FORMS: WordForms = ["рядок", "рядки", "рядків"];
+const COLUMN_FORMS: WordForms = ["стовпець", "стовпці", "стовпців"];
+const FRAME_FORMS: WordForms = ["кадр", "кадри", "кадрів"];
+
+/** Returns "1 кадр", "3 кадри" or "5 кадрів": the Ukrainian plural of a count. */
+const pluralize = function (forms: WordForms, count: number) {
+  const lastTwo = count % 100;
+  const last = count % 10;
+  if (last === 1 && lastTwo !== 11) {
+    return count + " " + forms[0];
   }
-  return count + " " + word + "s";
+  if (last >= 2 && last <= 4 && (lastTwo < 12 || lastTwo > 14)) {
+    return count + " " + forms[1];
+  }
+  return count + " " + forms[2];
 };
 
 export class PngExportController extends AbstractSettingController {
@@ -129,9 +140,9 @@ export class PngExportController extends AbstractSettingController {
       {
         width: width,
         height: height,
-        rows: pluralize("row", rows),
-        columns: pluralize("column", columns),
-        frames: pluralize("frame", frames)
+        rows: pluralize(ROW_FORMS, rows),
+        columns: pluralize(COLUMN_FORMS, columns),
+        frames: pluralize(FRAME_FORMS, frames)
       }
     );
   }

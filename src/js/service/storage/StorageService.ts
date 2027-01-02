@@ -122,7 +122,7 @@ export class StorageService {
   onSaveSuccess_(): void {
     $.publish(Events.SHOW_NOTIFICATION, [
       {
-        content: "Successfully saved !",
+        content: "Збережено!",
         hideDelay: 3000
       }
     ]);
@@ -131,7 +131,7 @@ export class StorageService {
   }
 
   onSaveError_(errorMessage: string): Promise<never> {
-    let errorText = "Saving failed";
+    let errorText = "Не вдалося зберегти";
     if (errorMessage) {
       errorText += " : " + errorMessage;
     }

@@ -26,9 +26,9 @@ import {
   assertWizardNext,
 } from "../../testutils";
 
-const RESIZE_TO_REASON = 'Fix fields for "Resize to"';
-const FRAME_SIZE_REASON = 'Fix fields for "Frame size"';
-const OFFSET_REASON = 'Fix fields for "Offset"';
+const RESIZE_TO_REASON = 'Виправ поля в розділі «Змінити розмір до»';
+const FRAME_SIZE_REASON = 'Виправ поля в розділі «Розмір кадру»';
+const OFFSET_REASON = 'Виправ поля в розділі «Зсув»';
 
 /** Open the wizard with an image, from an empty sprite so that it imports directly */
 const openWizardWithImage = async (page: Page, rows: string[], name = 'image.png') => {

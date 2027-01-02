@@ -21,7 +21,7 @@ const notifications = [
   {
     kind: 'save result',
     trigger: (page: Page) => page.keyboard.press(`${CMD_OR_CTRL}+s`),
-    message: 'Successfully saved !',
+    message: 'Збережено!',
     hidesAfterSeconds: 3,
   },
   {
@@ -33,7 +33,7 @@ const notifications = [
   {
     kind: 'warning',
     trigger: (page: Page) => tryToRemapPenTo(page, '1'),
-    message: 'Key cannot be remapped (1)',
+    message: 'Цю клавішу не можна змінити (1)',
     hidesAfterSeconds: 5,
   },
 ];
@@ -74,10 +74,10 @@ test.describe('Notifications', () => {
 
     // Show a first message.
     await tryToRemapPenTo(page, '1');
-    await assertOnlyNotification(page, 'Key cannot be remapped (1)');
+    await assertOnlyNotification(page, 'Цю клавішу не можна змінити (1)');
 
     // Show a second message: it takes the place of the first.
     await remapShortcut(page, 'tool-pen', '2');
-    await assertOnlyNotification(page, 'Key cannot be remapped (2)');
+    await assertOnlyNotification(page, 'Цю клавішу не можна змінити (2)');
   });
 });

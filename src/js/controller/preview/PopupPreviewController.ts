@@ -7,7 +7,7 @@ import { Template } from "@/utils/Template";
 import { assertInitialized } from "@/utils/core";
 import type { PublicPiskelController } from "@/controller/piskel/PublicPiskelController";
 
-const POPUP_TITLE = "Piskel - preview";
+const POPUP_TITLE = "Піксельна анімація: перегляд";
 
 export class PopupPreviewController {
   piskelController: PublicPiskelController;

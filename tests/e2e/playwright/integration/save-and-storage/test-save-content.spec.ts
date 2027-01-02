@@ -223,7 +223,7 @@ test.describe('Saving with the keyboard', () => {
     await waitForGrid(page, 10, 10, PIXEL_AT_0_0);
 
     await page.keyboard.press(`${CMD_OR_CTRL}+s`);
-    await assertNotification(page, 'Successfully saved !');
+    await assertNotification(page, 'Збережено!');
 
     // Load it in a new session.
     const newSession = await openEditorInNewPage(page);

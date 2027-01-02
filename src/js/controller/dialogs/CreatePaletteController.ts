@@ -73,7 +73,7 @@ export class CreatePaletteController extends AbstractDialogController {
       paletteId == Constants.CURRENT_COLORS_PALETTE_ID;
     if (paletteId && !isCurrentColorsPalette) {
       importFileButton.style.display = "none";
-      this.setTitle("Edit Palette");
+      this.setTitle("Змінити палітру");
 
       const paletteObject = assertInitialized(
         this.paletteService,
@@ -88,17 +88,17 @@ export class CreatePaletteController extends AbstractDialogController {
     } else {
       downloadButton.style.display = "none";
       deleteButton.style.display = "none";
-      this.setTitle("Create Palette");
+      this.setTitle("Нова палітра");
 
       const uuid = Uuid.generate();
       if (isCurrentColorsPalette) {
         palette = new Palette(
           uuid,
-          "Current colors clone",
+          "Копія використаних кольорів",
           this.getCurrentColors_()
         );
       } else {
-        palette = new Palette(uuid, "New palette", []);
+        palette = new Palette(uuid, "Нова палітра", []);
       }
     }
 
@@ -159,7 +159,7 @@ export class CreatePaletteController extends AbstractDialogController {
   deletePalette_(): void {
     if (
       window.confirm(
-        "Are you sure you want to delete palette " +
+        "Точно видалити палітру " +
           assertInitialized(this.palette, "palette").name
       )
     ) {

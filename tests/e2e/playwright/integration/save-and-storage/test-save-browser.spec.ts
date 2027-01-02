@@ -175,7 +175,7 @@ test.describe('Browse local saves dialog', () => {
     await openBrowseLocalSaves(page);
     const confirmation = answerNextConfirm(page, 'accept');
     await page.locator('[data-action="load"][data-name="confirm-test"]').click();
-    expect(await confirmation).toContain('erase');
+    expect(await confirmation).toContain('стерто');
 
     // The saved pixels are back, without the drawing.
     await assertColorRows(page, SAVED_SPRITE);

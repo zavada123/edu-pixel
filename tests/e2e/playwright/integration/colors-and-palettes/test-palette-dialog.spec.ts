@@ -240,7 +240,7 @@ test.describe('Cloning the current colors', () => {
     await assertSelectedPalette(page, 'Використані кольори');
     await openEditPaletteDialog(page);
 
-    await expect(getPaletteNameInput(page)).toHaveValue('Current colors clone');
+    await expect(getPaletteNameInput(page)).toHaveValue('Копія використаних кольорів');
     await assertPaletteDialogColors(page, [BLACK]);
   });
 });

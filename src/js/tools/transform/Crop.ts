@@ -17,8 +17,8 @@ export class Crop extends Tool {
     this.tooltipDescriptors = [
       {
         description:
-          "Crop to fit the content or the selection. " +
-          "Applies to all frames and layers!"
+          "Обрізати полотно до малюнка або до виділення. " +
+          "Діє на всі кадри й шари!"
       }
     ];
   }

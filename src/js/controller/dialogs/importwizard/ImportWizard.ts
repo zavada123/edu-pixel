@@ -111,7 +111,7 @@ export class ImportWizard extends AbstractDialogController {
       );
     } else {
       console.error(
-        "Unsupported import. Only single piskel or single image are supported at the moment."
+        "Такий імпорт не підтримується. Можна імпортувати лише один малюнок або одну картинку."
       );
       this.closeDialog();
     }

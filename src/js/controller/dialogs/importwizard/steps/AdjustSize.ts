@@ -96,14 +96,14 @@ export class AdjustSize extends AbstractImportStep {
     if (isBigger && keep) {
       anchorInfo.innerHTML = [
         '<div class="import-resize-warning">',
-        "  Imported content will be cropped!",
+        "  Імпортований вміст буде обрізано!",
         "</div>",
-        "Select crop anchor:"
+        "Вибери, звідки обрізати:"
       ].join("");
     } else if (isBigger) {
-      anchorInfo.innerHTML = "Select resize anchor:";
+      anchorInfo.innerHTML = "Вибери точку для зміни розміру:";
     } else {
-      anchorInfo.innerHTML = "Select position anchor:";
+      anchorInfo.innerHTML = "Вибери, де розмістити:";
     }
   }
 

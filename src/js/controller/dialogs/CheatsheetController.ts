@@ -57,11 +57,7 @@ export class CheatsheetController extends AbstractDialogController {
   }
 
   onRestoreDefaultsClick_(): void {
-    if (
-      window.confirm(
-        "Replace all custom shortcuts by the default Piskel shortcuts ?"
-      )
-    ) {
+    if (window.confirm("Повернути стандартні гарячі клавіші замість своїх?")) {
       assertInitialized(
         app.shortcutService,
         "shortcutService"
@@ -207,8 +203,8 @@ export class CheatsheetController extends AbstractDialogController {
     }
 
     const title = shortcut.isEditable()
-      ? "Click to edit the key"
-      : "Shortcut cannot be remapped";
+      ? "Натисни, щоб змінити клавішу"
+      : "Цю клавішу не можна змінити";
 
     const markup = Template.replace(shortcutTemplate, {
       id: shortcut.getId(),
@@ -241,10 +237,10 @@ export class CheatsheetController extends AbstractDialogController {
 
   getHelptextTitle_(): string {
     const helpItems = [
-      "Click on a shortcut to change the key.",
-      "When the shortcut blinks, press the key on your keyboard to assign it.",
-      "White shortcuts can not be edited.",
-      "Click on 'Restore default shortcuts' to erase all custom shortcuts."
+      "Натисни на клавішу, щоб змінити її.",
+      "Коли вона блимає, натисни нову клавішу на клавіатурі.",
+      "Білі клавіші змінити не можна.",
+      "Кнопка «Повернути стандартні клавіші» скасує всі твої зміни."
     ];
 
     let helptextTitle = helpItems.reduce(function (p, n) {

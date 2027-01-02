@@ -22,7 +22,7 @@ test.describe('Performance notification', () => {
     // Resize it past the limit: the message shows, with the icon.
     await resizeSprite(page, 600, 600);
     await assertPerformanceIcon(page, true);
-    await assertOnlyNotification(page, 'Performance problem detected');
+    await assertOnlyNotification(page, 'Редактор може працювати повільно');
 
     // Its link opens the dialog.
     await clickNotificationLink(page);
@@ -33,7 +33,7 @@ test.describe('Performance notification', () => {
     // Resize past the limit, and dismiss the message.
     await openEditor(page);
     await resizeSprite(page, 600, 600);
-    await assertOnlyNotification(page, 'Performance problem detected');
+    await assertOnlyNotification(page, 'Редактор може працювати повільно');
     await closeNotification(page);
     await assertNoNotification(page);
 
@@ -50,7 +50,7 @@ test.describe('Performance notification', () => {
 
     // Past the limit again, the message shows again.
     await resizeSprite(page, 600, 600);
-    await assertOnlyNotification(page, 'Performance problem detected');
+    await assertOnlyNotification(page, 'Редактор може працювати повільно');
   });
 });
 

@@ -11,8 +11,11 @@ if (Uint8Array) {
 }
 
 export const Base64 = {
+  /** Decodes base64 data, such as a data-uri, as UTF-8 text. */
   toText(base64: string): string {
-    return window.atob(base64.replace(/data\:.*?\;base64\,/, ""));
+    const binary = window.atob(base64.replace(/data\:.*?\;base64\,/, ""));
+    const bytes = Uint8Array.from(binary, (char) => char.charCodeAt(0));
+    return new TextDecoder().decode(bytes);
   },
 
   decode(base64: string): ArrayBuffer {

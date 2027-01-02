@@ -92,9 +92,9 @@ export class UserWarningController {
       $.publish(Events.SHOW_NOTIFICATION, [
         {
           content:
-            "Performance problem detected, " +
+            "Редактор може працювати повільно, " +
             '<a href="#" style="color:red;" data-performance-info-link="true">' +
-            "learn more?</a>",
+            "докладніше</a>",
           hideDelay: 5000
         }
       ]);

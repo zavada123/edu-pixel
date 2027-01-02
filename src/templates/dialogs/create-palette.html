@@ -1,22 +1,22 @@
 <script type="text/template" id="templates/dialogs/create-palette.html">
   <div class="dialog-wrapper">
     <h3 class="dialog-head">
-      <span class="dialog-title">Create palette</span>
+      <span class="dialog-title">Нова палітра</span>
       <span class="dialog-close">X</span>
     </h3>
     <div class="dialog-create-palette" style="font-size:1.3em">
         <div class="create-palette-section form-section">
-          <span class="create-palette-name-label">Name</span>
-          <input type="text" class="textfield create-palette-name-input" name="palette-name" placeholder="palette name ..."/>
+          <span class="create-palette-name-label">Назва</span>
+          <input type="text" class="textfield create-palette-name-input" name="palette-name" placeholder="назва палітри…"/>
           <div class="create-palette-import-section">
             <button
               type="button"
-              rel="tooltip" data-placement="right" title="Import palette from an existing Image or from a palette file"
-              class="button  button-primary create-palette-import-button">Import from file</button>
+              rel="tooltip" data-placement="right" title="Імпортувати палітру з картинки або з файлу палітри"
+              class="button  button-primary create-palette-import-button">Імпорт з файлу</button>
             <button
               type="button"
-              rel="tooltip" data-placement="right" title="Download the palette as a GPL file"
-              class="button  button-primary create-palette-download-button">Download as file</button>
+              rel="tooltip" data-placement="right" title="Завантажити палітру як файл GPL"
+              class="button  button-primary create-palette-download-button">Завантажити як файл</button>
             <input style="display:none"
               class="create-palette-import-input"
               type="file" value="file" accept="*"/>
@@ -64,10 +64,10 @@
           </div>
         </div>
         <div class="create-palette-actions">
-          <button type="button" name="create-palette-cancel" data-action="cancel" class="button create-palette-cancel">Cancel</button>
-          <button type="button" name="create-palette-delete" data-action="delete" class="button button-primary create-palette-delete">Delete</button>
-          <!-- <button type="button" name="create-palette-clone" class="button button-primary create-palette-clone">Save as new</button> -->
-          <button type="button" name="create-palette-submit" data-action="submit" class="button button-primary create-palette-submit">Save</button>
+          <button type="button" name="create-palette-cancel" data-action="cancel" class="button create-palette-cancel">Скасувати</button>
+          <button type="button" name="create-palette-delete" data-action="delete" class="button button-primary create-palette-delete">Видалити</button>
+          <!-- <button type="button" name="create-palette-clone" class="button button-primary create-palette-clone">Зберегти як нову</button> -->
+          <button type="button" name="create-palette-submit" data-action="submit" class="button button-primary create-palette-submit">Зберегти</button>
         </div>
     </div>
   </div>

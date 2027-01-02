@@ -37,7 +37,7 @@ export class LocalStorageService {
       ).getPiskel(name)
     ) {
       const confirmOverwrite = window.confirm(
-        "There is already a piskel saved as " + name + ". Overwrite ?"
+        "Уже є малюнок з назвою " + name + ". Замінити його?"
       );
       if (!confirmOverwrite) {
         return Promise.reject(
