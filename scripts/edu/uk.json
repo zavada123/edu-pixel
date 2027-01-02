@@ -194,5 +194,6 @@
   "Select resize anchor:": "Вибери точку для зміни розміру:",
   "Select position anchor:": "Вибери, де розмістити:",
   "Unsupported import. Only single piskel or single image are supported at the moment.": "Такий імпорт не підтримується. Можна імпортувати лише один малюнок або одну картинку.",
-  "Piskel - preview": "Піксельна анімація: перегляд"
+  "Piskel - preview": "Піксельна анімація: перегляд",
+  "1 to 9": "1 … 9"
 }

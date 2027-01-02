@@ -184,7 +184,7 @@ export const Shortcuts: ShortcutsDefinition = {
       "select-color",
       "Вибрати колір палітри за номером",
       "123456789".split(""),
-      "1 to 9"
+      "1 … 9"
     )
   },
 
